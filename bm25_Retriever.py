@@ -1,0 +1,10 @@
+from langchain_community.retrievers import BM25Retriever
+
+def create_bm25_retriever(chunks):
+
+    bm25_retriever = BM25Retriever(
+        chunks=chunks,
+        k=5
+    )
+
+    return bm25_retriever

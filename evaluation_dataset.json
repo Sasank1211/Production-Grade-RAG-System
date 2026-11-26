@@ -1,0 +1,14 @@
+[
+  {
+    "question": "What is machine learning?",
+    "ground_truth": "Machine learning is a branch of AI that enables systems to learn patterns from data."
+  },
+  {
+    "question": "What is Python?",
+    "ground_truth": "Python is a high-level programming language."
+  },
+  {
+    "question": "What is deep learning?",
+    "ground_truth": "Deep learning is a subset of machine learning that uses neural networks with multiple layers."
+  }
+]
