@@ -50,7 +50,7 @@ The project is implemented in three phases.
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/Production-Grade-RAG-System.git
+   git clone https://github.com/Sasank1211/Production-Grade-RAG-System.git
    ```
 
 2. Navigate into the project:
